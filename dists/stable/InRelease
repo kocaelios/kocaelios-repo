@@ -1,0 +1,33 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: KocaeliOS
+Label: KocaeliOS
+Suite: stable
+Codename: stable
+Date: Sun, 13 Dec 2026 10:55:59 GMT
+Architectures: amd64
+Components: main
+Description: KocaeliOS paket deposu
+MD5Sum:
+ 069cb2c51c3eff054316b4461b9f037d     1005 main/binary-amd64/Packages
+ 9a92185891438dee5aa13d4876a48647      552 main/binary-amd64/Packages.gz
+SHA256:
+ 0fad78e72e4016db8cbb206ea27db443467367d84c93f70f6c0454d95ea5f9a5     1005 main/binary-amd64/Packages
+ e5cfd3738802476543798320bb9ebfcfaca0ba62510f506f342931b65710ac5f      552 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEfODKJxJ/l/hdqArMoJEIdfveclYFAmseeb8ACgkQoJEIdfve
+clbbLhAA1hcAXfGVufJGYCGTf7KtB+OLtCpE/yNNd56ciqKSXTJIXY+J5bITsB+Z
+Q3lYB5yEy3YWCB+MQNl76JOS+ZtbAiCY++OK0pDRiOj/DlxWU4Oa3BoBKskx2GMs
+oLaPdwLVRzVfYTYPk4Rq6tg6MmXwn3Oi/9hWwX1lAnG87W+TcFD/KbwVCsiXJtCW
+RJ+OkSs6+IUO53Swa2+4r7kWS0BC/KUuHgmeodSdyQMUnvkjljxaJd5NevJ2ASJa
+KxLeB7Q/Er4MdT/E2Q0sb8D8hSe5dtIIaKHB2t5+FXDIAwjTWqVC155h2mLuZYKR
+7Z3ieD2H/6c4v544OQkUQmYIPK0eSaV5R3TLIojuAbuY6OeiWPrYjhXytLSgBjiG
+obelN2k5vdLuiXykHRY2s5kHxyZS0hER6QFSfNe+da/1hDTTHuRHCsxK225IhShQ
+M1DxuWb9ao6pxGyctS8LM6yh5aEI52yeK9lUNej8GHFi+GCZYUNM1f1hhlDDZh5e
+hsGVz0MKoqYRbshgrIbBFR01vxXr08mVifloBkTuyHj8hMjYSf2uuCUXSq9HxlnS
+2HQ/jibmqKYYwkk1kFQFjUEfbtqDAU2y7ZCr2/xbifDZ5Woqb1mhN0ufFSnhwscn
+yzxoIPJo0sEGSUl6DQmYMZilawPZh4lcqQzE3TbsT3A4bdrgRYU=
+=1ryW
+-----END PGP SIGNATURE-----

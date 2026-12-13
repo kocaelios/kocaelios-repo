@@ -1,0 +1,28 @@
+Package: kocaelios-ayarlar
+Version: 0.2.0
+Architecture: all
+Maintainer: KocaeliOS <repo@kocaelios.com.tr>
+Section: misc
+Priority: optional
+Depends: kocaelios-keyring, plymouth
+Description: KocaeliOS gorunum ve sistem ayarlari
+ KocaeliOS temasi, duvar kagitlari, acilis ve yukleme ekranlari,
+ kapanis suresi ayari ve bilgisayar turu (profil) komutu.
+Filename: pool/main/kocaelios-ayarlar_0.2.0_all.deb
+Size: 195232
+MD5sum: 0226a4582cd81f20c9d92ff1107a0f4f
+SHA256: e7448c74c328605bb85936b77e7d2753a553f04e70eb73872c25bfae080a8e9d
+
+Package: kocaelios-keyring
+Version: 1.0
+Architecture: all
+Maintainer: KocaeliOS <repo@kocaelios.com.tr>
+Section: misc
+Priority: important
+Description: KocaeliOS paket deposu ve imza anahtari
+ KocaeliOS guncellemelerinin geldigi depoyu (repo.kocaelios.com.tr)
+ ve depo imza anahtarini sisteme tanitir.
+Filename: pool/main/kocaelios-keyring_1.0_all.deb
+Size: 2176
+MD5sum: 7322cc1a99eaf1ec4e56185095097da2
+SHA256: 5529d0ade7f934dc6a4383daa39e196de67545e736c9ba91b905ec787f925a6b

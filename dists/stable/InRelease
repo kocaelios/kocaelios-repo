@@ -5,29 +5,29 @@ Origin: KocaeliOS
 Label: KocaeliOS
 Suite: stable
 Codename: stable
-Date: Sun, 13 Dec 2026 10:55:59 GMT
+Date: Sun, 13 Dec 2026 13:55:33 GMT
 Architectures: amd64
 Components: main
 Description: KocaeliOS paket deposu
 MD5Sum:
- 069cb2c51c3eff054316b4461b9f037d     1005 main/binary-amd64/Packages
- 9a92185891438dee5aa13d4876a48647      552 main/binary-amd64/Packages.gz
+ 979ba4dda2cc2242ad2956a9d77b1f4f     2135 main/binary-amd64/Packages
+ 786d9732665979106f3222b76b154e2e      876 main/binary-amd64/Packages.gz
 SHA256:
- 0fad78e72e4016db8cbb206ea27db443467367d84c93f70f6c0454d95ea5f9a5     1005 main/binary-amd64/Packages
- e5cfd3738802476543798320bb9ebfcfaca0ba62510f506f342931b65710ac5f      552 main/binary-amd64/Packages.gz
+ 5bed3ad9ca66af06a8996680766956c59d18d982c4de4b23d59cf9e856a2870a     2135 main/binary-amd64/Packages
+ 16cf43d6dc3864ac73af3551d66112a2eb872019e5ec234bfe23a0d54a9529ef      876 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEfODKJxJ/l/hdqArMoJEIdfveclYFAmseeb8ACgkQoJEIdfve
-clbbLhAA1hcAXfGVufJGYCGTf7KtB+OLtCpE/yNNd56ciqKSXTJIXY+J5bITsB+Z
-Q3lYB5yEy3YWCB+MQNl76JOS+ZtbAiCY++OK0pDRiOj/DlxWU4Oa3BoBKskx2GMs
-oLaPdwLVRzVfYTYPk4Rq6tg6MmXwn3Oi/9hWwX1lAnG87W+TcFD/KbwVCsiXJtCW
-RJ+OkSs6+IUO53Swa2+4r7kWS0BC/KUuHgmeodSdyQMUnvkjljxaJd5NevJ2ASJa
-KxLeB7Q/Er4MdT/E2Q0sb8D8hSe5dtIIaKHB2t5+FXDIAwjTWqVC155h2mLuZYKR
-7Z3ieD2H/6c4v544OQkUQmYIPK0eSaV5R3TLIojuAbuY6OeiWPrYjhXytLSgBjiG
-obelN2k5vdLuiXykHRY2s5kHxyZS0hER6QFSfNe+da/1hDTTHuRHCsxK225IhShQ
-M1DxuWb9ao6pxGyctS8LM6yh5aEI52yeK9lUNej8GHFi+GCZYUNM1f1hhlDDZh5e
-hsGVz0MKoqYRbshgrIbBFR01vxXr08mVifloBkTuyHj8hMjYSf2uuCUXSq9HxlnS
-2HQ/jibmqKYYwkk1kFQFjUEfbtqDAU2y7ZCr2/xbifDZ5Woqb1mhN0ufFSnhwscn
-yzxoIPJo0sEGSUl6DQmYMZilawPZh4lcqQzE3TbsT3A4bdrgRYU=
-=1ryW
+iQIzBAEBCgAdFiEEfODKJxJ/l/hdqArMoJEIdfveclYFAmseo9UACgkQoJEIdfve
+clYOfhAAoJeKcpeglKF+wEevWBT1ydNw/mIEtqSENUS2d9X+Rf/yUHpNRb+C1m6u
+ixornLoqsTpEuVLyKSS0aXRlxqrQ06kKL8s5GsGOmxa9lnhvThtTX43teUsvPiuX
+/ViC1DM45vBkR96wi3YI5BLd8u+D99KNopkebh84dsmMRt65qVdqlVBXUhbysh9h
+cJmWpVHj61wm1EKMoqGJI2mCef5kPfYWP9Qm0E8NxImHpMVOxqNDI60vAEBcZGpN
+tOJWl6YqEmeHSFU1IkqEwEv4Buo5moregO88Pzi53+edsg7uJkqAHbKXaQUt/HnI
+tHra75Xag9NIiqETQp+voh4j1nPjSISPelZ+by6LihtpeFtoK10oTEDGWT2uHdHB
+/EBEPUwTt9jkLtYKq0iZkP6niUZu+jIvxMi+xC0oaZktAvUGnD7TtUPnDIs7rA9v
+5yFcuq3Xcze+PMhSZSufWTzx93hBg6M3Z/M6laxrpJCoOtD4u0jJM6KQHa/eGmCy
+2kUPQvLzgEzonaNfzX3NOsFgzeOohINtiw91BgxxmsPEW1vkgf7UHBpBeZ/nZ7l/
+SFGxNQfAuTmXe6sbYgcD9feKD9PMX+BYvHM6mO1YJTNNFV9dG4t/IXt0V8y9fso6
+Wfolj9dtmaqzjUW9RGKd7IGmQap+AvrL9QL0qcUbdy5pgTGnepQ=
+=HJAQ
 -----END PGP SIGNATURE-----

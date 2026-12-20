@@ -45,6 +45,22 @@ Size: 199220
 MD5sum: b4270c70384d9deaa7558b9ed8d4813f
 SHA256: be1367467d311a427570aa0902c4ff12556bf69282dd6877e2202da1598fe844
 
+Package: kocaelios-ayarlar
+Version: 0.3.3
+Architecture: all
+Maintainer: KocaeliOS <repo@kocaelios.com.tr>
+Section: misc
+Priority: optional
+Depends: kocaelios-keyring, plymouth, plasma-systemmonitor, zram-tools, thermald
+Description: KocaeliOS gorunum ve sistem ayarlari
+ KocaeliOS temasi, duvar kagitlari, acilis ve kapanis ekranlari,
+ hap seklinde gorev cubugu, Gorev Yoneticisi, dKocaeli adi, bilgisayar
+ turu (profil) komutu, guc ve bellek optimizasyonu, kocaeli:// adresleri.
+Filename: pool/main/kocaelios-ayarlar_0.3.3_all.deb
+Size: 200028
+MD5sum: 3ff4b9ddccd3e8b538976f0e4e99a40f
+SHA256: 58e179f25bd4c39d51ac908564cc249f8a6a01872df0ccfa2918bbe5f63492e6
+
 Package: kocaelios-keyring
 Version: 1.0
 Architecture: all
@@ -55,9 +71,9 @@ Description: KocaeliOS paket deposu ve imza anahtari
  KocaeliOS guncellemelerinin geldigi depoyu (repo.kocaelios.com.tr)
  ve depo imza anahtarini sisteme tanitir.
 Filename: pool/main/kocaelios-keyring_1.0_all.deb
-Size: 2188
-MD5sum: 7f468c3aa38092a45afd3f9aca113112
-SHA256: 10da772dbb36747964d1b649f80ff267930ea49d19dabb6ab88d80046d6d9c95
+Size: 2192
+MD5sum: 603ad8466bcb9c3c633a6ba7ab3ce041
+SHA256: 580dad2f619cf9f841070c52e8f4aa41c184bc2da799fd19bea26afdceee9ef2
 
 Package: kocaelios-terminal
 Version: 0.1.0
@@ -71,6 +87,6 @@ Description: Kocaeli Terminal
  KocaeliOS'un kendi komut satiri: /komut sozdizimi, Kocaeli ve Linux modlari,
  guncelleme ve internet komutlari.
 Filename: pool/main/kocaelios-terminal_0.1.0_all.deb
-Size: 4892
-MD5sum: 3a9dd8de9d7fd40ffd9d66ffdcc37e1c
-SHA256: 218beff082887596798e739553888b972882c5889e3f0b39e8723734ad52e422
+Size: 4900
+MD5sum: 23f404c89c44679d2dce01d9c7e0dcf2
+SHA256: 741ec8bf3e28498c23998596fe73291b8e22b1b5ae78821c654ecf1730e78c51

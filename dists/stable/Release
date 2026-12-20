@@ -2,13 +2,13 @@ Origin: KocaeliOS
 Label: KocaeliOS
 Suite: stable
 Codename: stable
-Date: Sun, 13 Dec 2026 13:55:33 GMT
+Date: Sun, 20 Dec 2026 15:35:06 GMT
 Architectures: amd64
 Components: main
 Description: KocaeliOS paket deposu
 MD5Sum:
- 979ba4dda2cc2242ad2956a9d77b1f4f     2135 main/binary-amd64/Packages
- 786d9732665979106f3222b76b154e2e      876 main/binary-amd64/Packages.gz
+ 74975acb3ed1fe6e52753a010a18758b     2795 main/binary-amd64/Packages
+ 5b646d52bdd0532d710e954e2b4be969     1024 main/binary-amd64/Packages.gz
 SHA256:
- 5bed3ad9ca66af06a8996680766956c59d18d982c4de4b23d59cf9e856a2870a     2135 main/binary-amd64/Packages
- 16cf43d6dc3864ac73af3551d66112a2eb872019e5ec234bfe23a0d54a9529ef      876 main/binary-amd64/Packages.gz
+ 9d0376d0620f52b269f081266dca5ce06d8227a073cf5e7f0b01b8a32a4cff19     2795 main/binary-amd64/Packages
+ fd610d6f5252c1cde45ee20ac732c6d9ce5cbed3d30a3f22254bbe28b82436b3     1024 main/binary-amd64/Packages.gz

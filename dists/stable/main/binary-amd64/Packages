@@ -91,9 +91,9 @@ Description: KocaeliOS gorunum ve sistem ayarlari
  turu (profil) secici, guc ve bellek optimizasyonu, kocaeli:// adresleri,
  canli oturum ve kurulum sonrasi temizlik.
 Filename: pool/main/kocaelios-ayarlar_0.4.0_all.deb
-Size: 201636
-MD5sum: b9c7d4c929ecb3382e2c14a268e561c7
-SHA256: fb2985e08da6e304ffb7b0679d227068a6d91b1c1672ce1c01ae223d17c3b000
+Size: 201672
+MD5sum: 773331adaf080949bb35c6ca662cd008
+SHA256: 3101aa4ae1d92ac674f8b931332b6657194b8a3e988fc7a4c1f61a965e5b16e5
 
 Package: kocaelios-keyring
 Version: 1.0
@@ -105,9 +105,9 @@ Description: KocaeliOS paket deposu ve imza anahtari
  KocaeliOS guncellemelerinin geldigi depoyu (repo.kocaelios.com.tr)
  ve depo imza anahtarini sisteme tanitir.
 Filename: pool/main/kocaelios-keyring_1.0_all.deb
-Size: 2192
-MD5sum: 2af197adf019114c726932b23fbb8060
-SHA256: 8de8fc106b51e28ade1515e05d942d1ebcee862f54c1fcd469eee64f770012b6
+Size: 2176
+MD5sum: d6b32209e6a070debd34bcbc914f9265
+SHA256: 674e7cc8b5aee719ea3752926dfd5bec50afe889bae48069443ef088ed78da58
 
 Package: kocaelios-terminal
 Version: 0.1.0
@@ -137,6 +137,6 @@ Description: Kocaeli Terminal
  KocaeliOS'un kendi komut satiri: /komut sozdizimi, Kocaeli ve Linux modlari,
  guncelleme, internet, uygulama kur/kaldir/ac komutlari.
 Filename: pool/main/kocaelios-terminal_0.2.0_all.deb
-Size: 18124
-MD5sum: f7c6d7804707ba5cd06352b31bbdef8a
-SHA256: d4d0a2f048843d115cfdc1964d4824b78fffe2eb642c5915182df5a5a9849c4e
+Size: 18104
+MD5sum: fd6e48b846e49894a94d1986904823ba
+SHA256: 290d3f4d126c06fac751de5196af665cf6d0be47e6926ce3ab9436e7f9584bcb
